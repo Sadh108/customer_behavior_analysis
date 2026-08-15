@@ -1,92 +1,87 @@
-# customer_behavior_analysis
-Customer Behavior Data Analysis portfolio project showcasing an end-to-end analytics workflow using Python, SQL, and Power BI. The project includes data cleaning, EDA, SQL-based business analysis, and interactive dashboard creation to derive actionable insights on customer purchasing behavior and loyalty.
+# Customer Behavior Data Analysis
 
-# 📊 Customer Behavior Data Analysis | Portfolio Project
+A data analysis project using **Python, SQL, and Power BI** to understand customer purchasing behavior and identify useful trends.
 
-## 📌 Project Overview
-This project is an **end-to-end Customer Behavior Data Analysis portfolio project**, designed to simulate a **real-world, industry-standard analytics workflow**.  
+## Project Overview
 
-The objective is to demonstrate how raw customer data can be transformed into **actionable business insights** using **Python, SQL, and Power BI** — covering everything from data cleaning and modeling to analysis, visualization, and reporting.
+In this project, I worked with customer shopping data and performed data cleaning, analysis, and visualization.
 
-This project was completed by following and implementing an excellent YouTube tutorial created by **Amlan Mohanty**, with the goal of strengthening my practical data analytics skills and building a strong portfolio project.
+The main goal was to understand:
 
----
+* Customer purchasing patterns
+* Customer spending behavior
+* Repeat purchases
+* Customer segments
+* Customer loyalty
 
-## 🎯 Objectives
-- Perform data cleaning and exploratory data analysis using Python  
-- Simulate real business scenarios using SQL  
-- Extract meaningful customer behavior insights  
-- Build an interactive Power BI dashboard for stakeholders  
-- Present insights in a clear, business-focused manner  
+## Tools Used
 
----
+* **Python:** Pandas, NumPy, Matplotlib, Seaborn
+* **SQL**
+* **Power BI**
 
-## 🧠 Skills & Tools Used
+## Project Steps
 
-### 🔹 Programming & Querying
-- **Python** (Pandas, NumPy, Matplotlib, Seaborn)
-- **SQL** (MySQL / PostgreSQL / MS SQL Server)
+### 1. Data Cleaning and Analysis — Python
 
-### 🔹 Data Visualization
-- **Power BI**
+* Loaded and explored the customer dataset.
+* Checked and handled missing and inconsistent data.
+* Cleaned and prepared the data for analysis.
+* Performed exploratory data analysis (EDA) to find patterns and trends.
 
-### 🔹 Core Concepts
-- Data Cleaning & Transformation  
-- Exploratory Data Analysis (EDA)  
-- Customer Segmentation  
-- Purchase Behavior Analysis  
-- Business Insight Generation  
+File: `Customer_Shopping_Behavior_Analysis.ipynb`
 
----
+### 2. SQL Analysis
 
-## 🗂️ Project Workflow
+* Loaded the cleaned data into SQL.
+* Created SQL queries to analyze customer purchases.
+* Analyzed customer spending, repeat purchases, and customer segments.
+* Used SQL to answer business-related questions.
 
-### 1️⃣ Data Preparation & EDA (Python)
-- Import and explore customer shopping data  
-- Handle missing values and data inconsistencies  
-- Feature understanding and transformations  
-- Initial exploratory analysis to identify patterns  
+File: `customer_behavior_sql_queries.sql`
 
-📄 File:  
-`Customer_Shopping_Behavior_Analysis.ipynb`
+### 3. Power BI Dashboard
 
----
+Created an interactive dashboard to show important customer and sales information.
 
-### 2️⃣ Data Modeling & Analysis (SQL)
-- Create a relational database  
-- Load cleaned data from Python into SQL  
-- Write SQL queries to answer business questions such as:
-  - Customer purchasing patterns  
-  - High-value customer segments  
-  - Loyalty and repeat purchase behavior  
+### KPIs
 
-📄 File:  
-`customer_behavior_sql_queries.sql`
+* Total Revenue
+* Total Orders
+* Average Order Value (AOV)
+* Cancellation/Return Rate
+* Unique Customers
 
----
+### Dashboard Analysis
 
-### 3️⃣ Visualization & Insights (Power BI)
-- Connect SQL database to Power BI  
-- Create an interactive dashboard  
-- Highlight key KPIs and customer trends  
-- Enable data-driven decision-making for stakeholders  
+* Revenue trend by month
+* Revenue by product category
+* Revenue by region/country
+* Payment method analysis
+* Order status by region
+* Top 10 best-selling products
 
-📄 File:  
-`customer_behavior_dashboard.pbix`
+### Filters
 
----
+* Date
+* Region
+* Product Category
+* Customer Segment
+* Order Status
 
-## 📊 Key Insights (Examples)
-- Identification of high-value and repeat customers  
-- Spending behavior across different customer segments  
-- Purchase trends and customer loyalty indicators  
-- Actionable insights for marketing and retention strategies  
+File: `customer_behavior_dashboard.pbix`
 
----
+## Key Insights
 
-## 🛠️ How to Run This Project
+The analysis helped identify:
 
-### Clone the Repository
-```bash
-git clone https://github.com/your-username/customer-behavior-data-analysis.git
-cd customer-behavior-data-analysis
+* Customer purchasing patterns
+* High-value customers
+* Repeat purchase behavior
+* Spending trends
+* Customer segments
+* Customer loyalty patterns
+
+## Skills Practiced
+
+**Python | Pandas | NumPy | SQL | Power BI | Data Cleaning | EDA | Data Analysis | Customer Segmentation | Data Visualization | Dashboard Development**
